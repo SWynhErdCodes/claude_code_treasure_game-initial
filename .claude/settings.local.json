@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm run *)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(Get-NetTCPConnection *)",
+      "PowerShell(vercel *)",
+      "PowerShell($token = \\(Get-Content \"$env:APPDATA\\\\com.vercel.cli\\\\auth.json\" 2>$null | ConvertFrom-Json\\).token; if \\(-not $token\\) { $token = \\(Get-Content \"$env:LOCALAPPDATA\\\\vercel\\\\auth.json\" 2>$null | ConvertFrom-Json\\).token }; Write-Output \"Token found: $\\($token -ne $null\\)\")",
+      "PowerShell(git init *)",
+      "PowerShell(git add *)"
+    ]
+  }
+}
